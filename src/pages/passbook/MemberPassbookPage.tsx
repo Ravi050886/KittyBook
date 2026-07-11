@@ -222,7 +222,7 @@ export const MemberPassbookPage: React.FC = () => {
                         <div className="flex flex-col items-center justify-center p-1 border-r border-slate-50">
                           <Users size={14} className="text-slate-400 mb-0.5" />
                           <span className="text-[8px] text-slate-400 font-bold uppercase">Members</span>
-                          <span className="font-bold text-slate-700 text-xs mt-0.5">{membersCount}</span>
+                          <span className="font-bold text-slate-700 text-xs mt-0.5">{group.members_count ?? group.duration}</span>
                         </div>
                         <div className="flex flex-col items-center justify-center p-1">
                           <CreditCard size={14} className="text-slate-400 mb-0.5" />

@@ -76,7 +76,7 @@ export function useAddMemberToGroup() {
 export function useRemoveSlotFromGroup() {
   const queryClient = useQueryClient();
   return useMutation({
-    mutationFn: ({ slotId, groupId }: { slotId: string; groupId: string }) =>
+    mutationFn: ({ slotId, groupId: _groupId }: { slotId: string; groupId: string }) =>
       dbService.removeSlotFromGroup(slotId),
     onSuccess: (_, variables) => {
       queryClient.invalidateQueries({ queryKey: ['group-members', variables.groupId] });
